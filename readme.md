@@ -24,6 +24,8 @@ AI-ChatBot/
 
 ## 🚀 Getting Started
 
+You need Python 3.10 or newer (the `google-genai` SDK does not install on 3.9).
+
 1. Create and activate a virtual environment:
 
    ```bash
